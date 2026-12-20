@@ -216,7 +216,8 @@ Tato část dokumentuje výslednou podobu projektu a jeho funkčnost.
 
 ### 9.1 Video – ukázka funkčního displeje
 
-**🎥 Sem vlož odkaz na video, ve kterém ukážeš celý funkční displej.**
+https://spselitdobruska-my.sharepoint.com/personal/vacekva1_spselit_cz/_layouts/15/stream.aspx?id=%2Fpersonal%2Fvacekva1_spselit_cz%2FDocuments%2FMicrosoft+Teams+Chat+Files%2FImportedSegment.819468565.014762_6197.mov&referrer=StreamWebApp.Web&referrerScenario=AddressBarCopied.view.d4348844-a135-449f-8948-c221d22cfc19
+
 
 Ve videu doporučuji ukázat:
 1. zařízení jako celek a jeho zapnutí,
