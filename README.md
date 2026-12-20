@@ -187,14 +187,14 @@ Hotové části:
 
 ### Fotografie výsledného zařízení
 
-**📷 Hlavní fotografie:** Sem vlož fotografii hotového fotbalového displeje.  
-Doporučený soubor: `hotovy-displej.jpg`.
+**📷 Hlavní video:**
+*Omlouvám se video se mi sem nepovedlo vložit ale poslal jsem Vám ho do našeho chatu na teamsech.
 
-**📷 Tabulka soutěže:** Sem vlož fotografii obrazovky s tabulkou některé soutěže.  
-Doporučený soubor: `tabulka-souteze.jpg`.
+**📷 Tabulka soutěže:** 
+: ![fotka hardwaru](foto2.jpeg)
 
-**📷 Výsledky zápasů:** Sem vlož fotografii obrazovky s posledními výsledky.  
-Doporučený soubor: `vysledky-zapasu.jpg`.
+**📷 Výsledky zápasů:**
+: ![fotka hardwaru](foto1.jpeg)
 
 ---
 
