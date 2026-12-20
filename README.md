@@ -161,12 +161,11 @@ Hlavní program `main.py` se spouští automaticky po zapnutí zařízení. Prog
 
 | Součást | Cena |
 |---|---:|
-| Raspberry Pi Pico 2 W | *Doplň cenu* |
-| Waveshare Pico-LCD-1.8 | *Doplň cenu* |
-| Napájení / powerbanka | *Doplň cenu, pokud byla zakoupena pro projekt* |
-| **Celkem** | **Doplň celkovou cenu** |
+| Raspberry Pi Pico 2 W | *170* |
+| Waveshare Pico-LCD-1.8 | *330* |
+| Napájení / powerbanka | *200* |
+| **Celkem** | **700** |
 
-*Ceny doplň podle skutečných pořizovacích cen. Pokud jsi některou součást už měl, můžeš uvést, že byla k dispozici.*
 
 ---
 
