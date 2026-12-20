@@ -187,9 +187,6 @@ Hotové části:
 
 ### Fotografie výsledného zařízení
 
-**📷 Hlavní video:**
-*Omlouvám se video se mi sem nepovedlo vložit ale poslal jsem Vám ho do našeho chatu na teamsech.
-
 **📷 Tabulka soutěže:** 
 : ![fotka hardwaru](foto2.jpeg)
 
@@ -210,41 +207,14 @@ Hotové části:
 
 ---
 
-## 📸 9. Fotografie, video a ukázky programu
+## 📸 9. Video ukázky displeje
 
 Tato část dokumentuje výslednou podobu projektu a jeho funkčnost.
 
 ### 9.1 Video – ukázka funkčního displeje
 
 https://spselitdobruska-my.sharepoint.com/personal/vacekva1_spselit_cz/_layouts/15/stream.aspx?id=%2Fpersonal%2Fvacekva1_spselit_cz%2FDocuments%2FMicrosoft+Teams+Chat+Files%2FImportedSegment.819468565.014762_6197.mov&referrer=StreamWebApp.Web&referrerScenario=AddressBarCopied.view.d4348844-a135-449f-8948-c221d22cfc19
-
-
-Ve videu doporučuji ukázat:
-1. zařízení jako celek a jeho zapnutí,
-2. že se displej po zapnutí sám spustí,
-3. přepínání tabulek všech čtyř soutěží,
-4. obrazovku s posledními výsledky zápasů,
-5. týmová loga a další zobrazované informace.
-
-Video můžeš nahrát například na YouTube jako neveřejné a sem vložit odkaz:
-
-```markdown
-[Video – ukázka funkčního fotbalového displeje](SEM_VLOŽ_ODKAZ_NA_VIDEO)
-```
-
-### 9.2 Fotografie výsledku
-Do složky `obrazky` nahraj fotografie hotového zařízení, tabulek soutěží, výsledků zápasů a detailu zapojení.
-
-### 9.3 Ukázka zdrojového kódu
-**📷 Sem vlož snímek obrazovky z Thonny s částí programu.**
-
-Vhodné části k vyfocení:
-- `connect_wifi()` – připojení k Wi-Fi,
-- `download_tables()` – stahování tabulek,
-- `download_matches()` – stahování výsledků,
-- `show_table()` – vykreslování tabulky na displeji.
-
-Není potřeba fotografovat celý program. Stačí několik přehledných ukázek důležitých částí. Před zveřejněním skryj API token a heslo k Wi-Fi.
+*Ve videu ukazuji součastný stav projektu. Po zapnutí se zobrazí tabulky a poslední odehrané zápasy vybraných lig, které se automaticky přepínají po patnácti sekundách.
 
 ---
 
