@@ -135,13 +135,12 @@ Připravil jsem soubory s logy týmů. Loga jsou uložena v adresáři `loga` a 
 ### 4.7 Automatický start a pravidelná aktualizace
 Hlavní program `main.py` se spouští automaticky po zapnutí zařízení. Program pravidelně kontroluje připojení a přibližně jednou za hodinu obnovuje získaná data.
 
-**📷 Fotografie z průběhu práce:** Sem vlož fotografii práce v Thonny nebo fotografii zařízení při testování.  
-Doporučený soubor: `vyvoj.jpg`.
+**📷 Fotografie z průběhu práce:** 
+: ![fotka hardwaru](foto8.jpeg)
+**📷 Ukázka zdrojového kódu:** 
+: ![fotka hardwaru](foto7.jpeg)
 
-**📷 Ukázka zdrojového kódu:** Sem vlož snímek obrazovky z Thonny s částí programu, například funkcí pro stahování tabulek nebo vykreslování výsledků.  
-Doporučený soubor: `kod-thonny.jpg`.
 
-Před zveřejněním snímku kódu zkontroluj, že na něm není vidět skutečné Wi-Fi heslo ani API token.
 
 ---
 
