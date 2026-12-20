@@ -69,13 +69,9 @@ Výsledkem je přenosný displej, který zobrazuje fotbalové informace bez nutn
 - Bundesliga,
 - Liga mistrů UEFA.
 
-**📷 Fotografie hardwaru:** Sem vlož fotografii Raspberry Pi Pico 2 W s nasazeným LCD displejem.  
-Doporučený soubor: `zapojeni.jpg`.
-
-Po nahrání obrázku do složky `obrazky` vlož například:
-```markdown
-![Zapojení Raspberry Pi Pico 2 W a LCD displeje](obrazky/zapojeni.jpg)
-```
+**📷 Fotografie hardwaru:** 
+: ![fotka hardwaru](foto6.jpeg)
+: ![fotka hardwaru](foto5.jpeg)
 
 ---
 
