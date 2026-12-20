@@ -3,7 +3,7 @@ Fotbalový informační displej s Raspberry Pi Pico 2 W, který zobrazuje výsle
 # ⚽ Fotbalový informační displej s Raspberry Pi Pico 2 W
 
 **Ročníkový projekt**  
-**Autor:** *Doplň své jméno*  
+**Autor:** Václav Vacek  
 **Školní rok:** 2026/2027
 
 ---
